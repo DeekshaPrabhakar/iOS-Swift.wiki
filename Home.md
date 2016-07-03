@@ -43,12 +43,4 @@ Necessary only if multiple statements in same line.
 
 ###Assertions
 
-####Numeric Literals
 
-####Numeric Type Conversion
-
-####Type Aliases
-
-####Tuples
-
-####Error Handling
